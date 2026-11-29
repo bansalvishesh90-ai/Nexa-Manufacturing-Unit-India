@@ -1,0 +1,32 @@
+{
+  "fields": [
+    {
+      "id": "fullName",
+      "label": "Full name",
+      "type": "text",
+      "placeholder": "Your full name",
+      "autocomplete": "name"
+    },
+    {
+      "id": "email",
+      "label": "Business email",
+      "type": "email",
+      "placeholder": "you@company.com",
+      "autocomplete": "email"
+    },
+    {
+      "id": "company",
+      "label": "Company",
+      "type": "text",
+      "placeholder": "Company name",
+      "autocomplete": "organization"
+    },
+    {
+      "id": "interest",
+      "label": "Area of interest",
+      "type": "select",
+      "emptyLabel": "Choose an area",
+      "options": ["Precision components", "Assembly support", "Production planning"]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+.section {
+  padding-block: 40px;
+  scroll-margin-top: 16px;
+}
+
+.intro {
+  margin: 12px 0 32px;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid li {
+  display: flex;
+}
+
+.card {
+  width: 100%;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.card img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 1.375rem;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+@media (min-width: 760px) {
+  .section {
+    padding-block: 56px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "brand": "Nexa Manufacturing Unit India",
+  "shortName": "Nexa Manufacturing",
+  "navigation": [
+    {
+      "label": "Capabilities",
+      "href": "#capabilities"
+    },
+    {
+      "label": "Our approach",
+      "href": "#approach"
+    },
+    {
+      "label": "Register interest",
+      "href": "#register"
+    }
+  ],
+  "hero": {
+    "eyebrow": "BUILT AROUND YOUR PRODUCTION BRIEF",
+    "heading": "Turn clear requirements into the next step.",
+    "body": "Bring your component, assembly and planning requirements together with a focused manufacturing enquiry.",
+    "primary": {
+      "label": "Register your interest",
+      "href": "#register"
+    },
+    "secondary": {
+      "label": "Explore capabilities",
+      "href": "#capabilities"
+    },
+    "image": "/assets/hero_factory.svg",
+    "imageAlt": "Illustration of a production machine, robotic arm and component conveyor"
+  },
+  "capabilitiesHeading": "A practical starting point for production.",
+  "capabilitiesIntro": "Choose the area that best fits your current requirements.",
+  "capabilities": [
+    {
+      "id": "components",
+      "title": "Precision components",
+      "body": "Outline materials, dimensions and component requirements for a focused discussion.",
+      "icon": "/assets/components.svg"
+    },
+    {
+      "id": "assembly",
+      "title": "Assembly support",
+      "body": "Bring together part lists, assembly steps and handling requirements.",
+      "icon": "/assets/assembly.svg"
+    },
+    {
+      "id": "planning",
+      "title": "Production planning",
+      "body": "Organize quantities, preferred timelines and the details needed for the next step.",
+      "icon": "/assets/planning.svg"
+    }
+  ],
+  "approachHeading": "Start with the essentials.",
+  "approach": [
+    {
+      "title": "Define your requirement",
+      "body": "Identify the area of manufacturing support you want to explore."
+    },
+    {
+      "title": "Share clear details",
+      "body": "Keep your company and enquiry information easy to review."
+    },
+    {
+      "title": "Prepare the next step",
+      "body": "Use a clear brief to guide a future production discussion."
+    }
+  ],
+  "registration": {
+    "eyebrow": "LET’S START WITH THE DETAILS",
+    "heading": "Register your interest.",
+    "body": "Complete the short form to review your enquiry details.",
+    "button": "Review registration",
+    "clearButton": "Clear form",
+    "note": "This page checks your entries locally. It does not send a request.",
+    "success": "Your details passed the on-page checks. Nothing has been sent."
+  },
+  "footer": {
+    "tagline": "Clear requirements. Considered production.",
+    "copyright": "© 2026 Nexa Manufacturing.",
+    "privacyTitle": "Form handling",
+    "privacyBody": "Entries are used only for on-page input checks. They are not sent to a server or saved by this application. Closing or clearing the page removes the current form values.",
+    "links": [
+      {
+        "label": "Capabilities",
+        "href": "#capabilities"
+      },
+      {
+        "label": "Register interest",
+        "href": "#register"
+      },
+      {
+        "label": "Form handling",
+        "href": "#privacy"
+      },
+      {
+        "label": "Back to top",
+        "href": "#top"
+      }
+    ]
+  }
+}
